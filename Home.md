@@ -1,6 +1,7 @@
 # DiscordPrototype Hub
 
-Welcome to the DiscordPrototype Home, the main hub for all documentation relating to this repo! 
+Welcome to the DiscordPrototype Home, the main hub for all documentation relating to this repo!
+
 For the sprint backlog, see the project's [storyboard](https://github.com/users/leonlolleonlol/projects/1).
 
 ## Meeting Minutes
