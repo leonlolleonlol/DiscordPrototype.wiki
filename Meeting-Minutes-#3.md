@@ -1,5 +1,5 @@
 ### What's Happened
-- _Massimo_ successfully merged a branch for the project's infrastructure.
+- _Massimo_ successfully merged a branch for the project's infrastructure to set-up the project directory and coding environment.
 - PR for database integration and router was good but needed review to ignore node_modules folder (done by _Ammar_).
 
 ### What's Planned
