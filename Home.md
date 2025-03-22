@@ -13,7 +13,7 @@ For the sprint backlog, see the project's [storyboard](https://github.com/users/
 - [Meeting #6](https://github.com/leonlolleonlol/DiscordPrototype/wiki/Meeting-Minutes-%236) - Mar. 1st
 - [Meeting #7](https://github.com/leonlolleonlol/DiscordPrototype/wiki/Meeting-Minutes-%237) - Mar. 5th
 - [Meeting #8](https://github.com/leonlolleonlol/DiscordPrototype/wiki/Meeting-Minutes-%238) - Mar. 19th
-
+- [Meeting #9](https://github.com/leonlolleonlol/DiscordPrototype/wiki/Meeting-Minutes-%239) - Mar. 22nd
 
 
 
