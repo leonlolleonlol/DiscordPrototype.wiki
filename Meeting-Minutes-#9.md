@@ -12,6 +12,6 @@ _If time allows: Allow admins to add users to existing group chats, and users to
 
 ### Planned to be Completed by Next Meeting -> Saturday, March 29th
 - Create appropriate user stories for assigned tasks.
-
+`<br>`
 
 **Meeting duration: 30 minutes**
