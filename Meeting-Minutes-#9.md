@@ -1,7 +1,7 @@
 This meeting was conducted in order to organize end goals for the final sprint, as well as assign members to varying tasks to be completed by the end of the sprint.
 
 ### Planned Member Assignments
-- admins may set members as admins _Ammar_
+- admins may set members as admins _Ammar_ & _Leon_
 - Implement CI _Matthew_
 - Instant refresh on message send (notifications as well) _Ryan_ and _Matthew_
 - UI for profile bar (avatar + name) and notification appearance _German_
