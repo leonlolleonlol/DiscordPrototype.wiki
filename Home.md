@@ -15,5 +15,7 @@ For the sprint backlog, see the project's [storyboard](https://github.com/users/
 - [Meeting #8](https://github.com/leonlolleonlol/DiscordPrototype/wiki/Meeting-Minutes-%238) - Mar. 19th
 - [Meeting #9](https://github.com/leonlolleonlol/DiscordPrototype/wiki/Meeting-Minutes-%239) - Mar. 22nd
 
+![MVC Diagram made for sprint 3](https://github.com/leonlolleonlol/DiscordPrototype/blob/dev/Diagrams/diagram-sprint3.png)
+
 
 
